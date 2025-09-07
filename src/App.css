@@ -1,0 +1,128 @@
+.app-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: white;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 2.8rem;
+  margin-bottom: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.search-box {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.search-box input {
+  padding: 12px;
+  width: 320px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  border: none;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  opacity: 0.9;
+}
+
+.error {
+  color: #ffb3b3;
+  margin-top: 10px;
+}
+
+.results {
+  margin-top: 40px;
+}
+
+.results h2 {
+  margin-bottom: 25px;
+  font-size: 22px;
+  color: #ffe082;
+}
+
+.results span {
+  color: #ffeb3b;
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.recommendation-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 12px;
+  width: 160px;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.recommendation-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.rec-title {
+  font-size: 16px;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.similarity-circle {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+}
+
+.similarity-circle svg {
+  transform: rotate(-90deg);
+  width: 80px;
+  height: 80px;
+}
+
+.similarity-circle circle {
+  fill: none;
+  stroke-width: 6;
+  stroke: #444;
+}
+
+.similarity-circle circle:nth-child(2) {
+  stroke: #00e676;
+  stroke-dasharray: 226;
+  stroke-dashoffset: calc(226 - (226 * var(--percent)) / 100);
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.percentage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  font-weight: bold;
+}
